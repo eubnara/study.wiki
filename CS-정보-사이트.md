@@ -1,0 +1,2 @@
+  - bash script 한글로 잘 설명해 놓았음 : https://mug896.gitbooks.io/shell-script/content/
+  - sed : https://mug896.gitbooks.io/sed-script/content/
